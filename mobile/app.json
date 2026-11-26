@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "SafeScan AI",
+    "slug": "safescan-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "primaryColor": "#059669",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.safescan.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SafeScan AI cần quyền truy cập Camera để chụp bảng thành phần bao bì, quét mã vạch sản phẩm, đối chiếu bàn cân 2 sản phẩm và dịch thực đơn nhà hàng.",
+        "NSPhotoLibraryUsageDescription": "SafeScan AI cần quyền truy cập Thư viện ảnh để phân tích ảnh nhãn bao bì hoặc trang thực đơn bạn chọn."
+      }
+    },
+    "android": {
+      "package": "com.safescan.ai",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#059669",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Cho phép SafeScan AI sử dụng Camera để chụp bảng thành phần, quét mã vạch và dịch thực đơn nhà hàng.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cho phép SafeScan AI chọn ảnh bao bì sản phẩm từ thư viện ảnh của bạn."
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "22d8efa1-84f7-4a62-aad8-63a28fb9fd40"
+      }
+    }
+  }
+}
